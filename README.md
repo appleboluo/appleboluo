@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/companions.png">
-  <img src="assets/companions-gentle.webp" width="100%" alt="Boluohas · 做短视频，也写工具。猫和柯基在电脑前轻轻歪头贴在一起，旁边浮起两颗小爱心。">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/boluo.png">
+  <img src="assets/boluo.webp" width="100%" alt="菠萝科技 | BOLUO · 做短视频，也写工具。猫和柯基在电脑前轻轻歪头贴在一起，旁边浮起两颗小爱心。">
 </picture>
 
 ### <img src="assets/topic.svg" width="23" height="23" align="absmiddle" alt=""> [云途 · AI 选题工作台](https://github.com/appleboluo/AI-Topic-Selection-Workbench)
