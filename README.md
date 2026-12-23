@@ -1,4 +1,7 @@
-![Boluohas · 做短视频，也写工具。猫侧眼看着歪头贴过来的柯基，面前放着一台蓝色电脑。](assets/companions.png)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/companions.png">
+  <img src="assets/companions-motion.webp" width="100%" alt="Boluohas · 做短视频，也写工具。小狗歪头蹭了蹭身旁的猫，两只一起眯起眼睛。">
+</picture>
 
 ### <img src="assets/topic.svg" width="23" height="23" align="absmiddle" alt=""> [云途 · AI 选题工作台](https://github.com/appleboluo/AI-Topic-Selection-Workbench)
 
