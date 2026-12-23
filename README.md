@@ -1,4 +1,4 @@
-![Boluohas · 做短视频，也写工具。猫和柯基一起守着电脑。](assets/desk.svg)
+![Boluohas · 做短视频，也写工具。猫侧眼看着歪头贴过来的柯基，面前放着一台蓝色电脑。](assets/companions.png)
 
 ### <img src="assets/topic.svg" width="23" height="23" align="absmiddle" alt=""> [云途 · AI 选题工作台](https://github.com/appleboluo/AI-Topic-Selection-Workbench)
 
