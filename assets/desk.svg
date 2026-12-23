@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 284" width="1000" height="284" role="img" aria-labelledby="title">
+<title id="title">Boluohas · 做短视频，也写工具。猫和柯基一起坐在电脑前。</title>
+<defs>
+  <linearGradient id="paper" x2="1" y2=".4">
+    <stop stop-color="#f1f6ff"/><stop offset="1" stop-color="#dbeaff"/>
+  </linearGradient>
+  <linearGradient id="lid" x2=".1" y2="1">
+    <stop stop-color="#739fff"/><stop offset="1" stop-color="#4579ec"/>
+  </linearGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="11" cy="11" r="1.35" fill="#95b4e5" opacity=".42"/>
+  </pattern>
+  <path id="spark" d="M0-13Q1-1 11 0Q1 1 0 13Q-1 1-11 0Q-1-1 0-13Z"/>
+  <g id="eye">
+    <ellipse rx="8.5" ry="11" fill="#202838"/><circle cx="2" cy="-4" r="3" fill="white"/>
+  </g>
+</defs>
+<rect width="1000" height="284" rx="26" fill="url(#paper)"/>
+<rect width="1000" height="284" rx="26" fill="url(#dots)"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b48">
+  <text x="53" y="146" font-weight="900" font-size="92" letter-spacing="-5">Boluohas<tspan fill="#366ff0">.</tspan></text>
+  <text x="60" y="205" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" font-size="33" letter-spacing="2">做短视频，也写工具。</text>
+</g>
+<g stroke="#376fe4" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" fill="none">
+  <path d="M265 219q58-9 128-3"/>
+  <path d="m457 89 9-18m2 27 17-10m-10 23 15-2"/>
+</g>
+<g fill="#528afb">
+  <use href="#spark" x="578" y="49"/><use href="#spark" x="937" y="149"/>
+  <use href="#spark" x="722" y="34" transform="translate(289 14) scale(.6)"/>
+</g>
+<ellipse cx="744" cy="242" rx="211" ry="12" fill="#b9d4fa"/>
+<g stroke="#21334e" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+  <!-- The three projects on the desk -->
+  <g transform="translate(506 106) rotate(-13)">
+    <rect width="62" height="45" rx="13" fill="#548aff" stroke-width="3.5"/>
+    <path d="M25 13v19l16-9Z" fill="#fff" stroke="white" stroke-width="3"/>
+  </g>
+  <g transform="translate(923 41) rotate(10)" stroke-width="3.5">
+    <rect width="55" height="52" rx="12" fill="#fff"/>
+    <path d="M12 37l11-13 8 6 12-16m-9 0h9v10" fill="none" stroke="#3273ec" stroke-width="4"/>
+  </g>
+  <!-- Cat -->
+  <path d="M598 232q-18-4-15-29c2-16-17-19-21-7-9 33 14 48 43 44" fill="#cf9b76"/>
+  <path d="M588 239q-1-84 73-86 58 0 66 86Z" fill="white"/>
+  <g transform="rotate(-6 665 136)">
+    <path d="M596 113Q588 49 601 57q17 3 39 24 24-7 49 1 38-31 43-19 4 7-1 56c25 55-18 78-70 78-50 0-99-26-65-84Z" fill="#fff"/>
+    <path d="M598 118q-7-53 3-59 16 3 38 24l14-3q-5 31-55 38m72-38q10 0 19 4 35-29 40-21 5 9 0 55-41-1-59-38" fill="#cc9875" stroke="none"/>
+    <path d="M603 100q-2-22 2-29l20 16m79 1 17-14 1 27" fill="#ffcbba" stroke-width="3"/>
+    <path d="M596 113Q588 49 601 57q17 3 39 24 24-7 49 1 38-31 43-19 4 7-1 56" fill="none"/>
+    <g stroke="none">
+      <ellipse cx="622" cy="153" rx="11" ry="6" fill="#ffc5be"/><ellipse cx="708" cy="153" rx="11" ry="6" fill="#ffc5be"/>
+      <use href="#eye" x="637" y="137"/><use href="#eye" x="695" y="137"/>
+    </g>
+    <g stroke-width="3.4">
+      <path d="M660 148q6-3 12 0l-6 6Z" fill="#f79f98"/>
+      <path d="M666 154q-3 11-13 5m13-5q3 11 13 5M604 146l-26-6m27 16-24 6m144-15 24-5m-23 15 21 5" fill="none"/>
+    </g>
+  </g>
+  <!-- Corgi -->
+  <path d="M748 239q9-87 81-83 62 1 76 83Z" fill="#f3a362"/>
+  <g transform="rotate(7 822 126)">
+    <path d="M742 113Q725 83 738 39q9-25 54 27 21-7 53-2 45-56 56-26 11 44-6 77c23 51-9 84-76 84-61 0-105-32-77-86Z" fill="#f2a05e"/>
+    <path d="M753 91q-14-21-5-44 16 11 26 29m92-1q9-18 23-28 8 24-4 44" fill="#ffc4ae" stroke-width="3.5"/>
+    <path d="M813 64q-3 58-37 69-23 9-29 32 10 28 72 32 56 0 72-31-7-25-36-35-27-9-34-67Z" fill="white" stroke="none"/>
+    <g stroke="none">
+      <use href="#eye" x="779" y="118"/><use href="#eye" x="857" y="118"/>
+      <ellipse cx="760" cy="137" rx="11" ry="6" fill="#f78b7c"/><ellipse cx="877" cy="137" rx="11" ry="6" fill="#f78b7c"/>
+    </g>
+    <path d="M766 97q6-8 13-5m75-1q9-3 14 5" stroke="white" fill="none" stroke-width="5"/>
+    <path d="M800 149q16 50 35 0Z" fill="#fa8d95" stroke-width="3.5"/>
+    <path d="M803 132q2-9 15-9t15 9q-1 8-15 13-12-4-15-13Z" fill="#202838" stroke="none"/>
+    <path d="M818 142q-10 15-23 3m23-3q10 15 23 3" fill="#fff" stroke-width="4"/>
+  </g>
+  <path d="M524 241h433" fill="none"/>
+  <!-- Coffee and laptop -->
+  <path d="M882 204q30-11 24 8-3 9-23 8" fill="none" stroke-width="5"/>
+  <path d="M844 196h43l-3 34q-1 9-10 9h-17q-10 0-11-10Z" fill="white"/>
+  <path d="M855 211h19l-5-5m5 17h-19l5 5" stroke="#427def" fill="none" stroke-width="3.3"/>
+  <path d="M647 233l-11-58q-1-9 9-9h164q10 0 9 10l-10 57Z" fill="url(#lid)"/>
+  <path d="M640 173h173" stroke="#a9c8ff" stroke-width="3"/>
+  <path d="M628 230h196q0 11-12 11H642q-14 0-14-11Z" fill="#b0cfff" stroke-width="4"/>
+  <path d="m715 193-9 7 9 7m24-14 9 7-9 7m-9-18-6 22" fill="none" stroke="white" stroke-width="5.5"/>
+  <path d="M595 239q0-15 18-15 17 0 18 15Zm297 0q-1-15 16-15 18 0 19 15Z" fill="white" stroke-width="4"/>
+  <path d="M607 238v-5m11 5v-5m285 5v-5m11 5v-5" stroke-width="2.7"/>
+</g>
+</svg>
