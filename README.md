@@ -1,3 +1,10 @@
+<p align="center">
+  <a href="https://boluoagi.com/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/boluo.png">
+    <img src="assets/boluo.webp" width="100%" alt="菠萝科技 | BOLUO · 做短视频，也写工具。点击访问菠萝官网">
+  </picture></a>
+</p>
+
 ### 你好，我是菠萝同学 👋
 
 我做短视频，分享自媒体运营经验，也教你用 AI 找选题、写脚本、剪视频。
@@ -8,13 +15,6 @@
 
 - 抖音　[菠萝同学](https://www.douyin.com/user/MS4wLjABAAAAA5YnD0VjvTxAWgqu_1vW_Sc0_iVpe79R-UVahnCVeKkujSuI0pNT2TGhUQkhOC_P)
 - YouTube　[@boluo同学](https://www.youtube.com/@boluo同学)
-
-<p align="center">
-  <a href="https://boluoagi.com/"><picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/boluo.png">
-    <img src="assets/boluo.webp" width="420" alt="菠萝科技 | BOLUO · 做短视频，也写工具。点击访问菠萝官网">
-  </picture></a>
-</p>
 
 **我的项目**
 
