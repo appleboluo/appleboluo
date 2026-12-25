@@ -11,18 +11,18 @@
 - 邮箱　[miaomoo@126.com](mailto:miaomoo@126.com)
 
 <p align="center">
-  <picture>
+  <a href="https://boluoagi.com/"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/boluo.png">
-    <a href="https://boluoagi.com/"><img src="assets/boluo.webp" width="420" alt="菠萝科技 | BOLUO · 做短视频，也写工具。点击访问菠萝官网"></a>
-  </picture>
+    <img src="assets/boluo.webp" width="420" alt="菠萝科技 | BOLUO · 做短视频，也写工具。点击访问菠萝官网">
+  </picture></a>
 </p>
 
 **我的项目**
 
-- [bl_topic](https://github.com/appleboluo/bl_topic) — 从热门视频的评论里找选题，写成拍摄稿。
-- [bl_share](https://github.com/YuntuAGI/bl_share) — 在手机和电脑之间互传照片、视频和文件。
+- [bl_topic](https://github.com/appleboluo/bl_topic) — 从热门评论中找选题、写脚本。
+- [bl_share](https://github.com/YuntuAGI/bl_share) — 手机和电脑互传视频、照片和文件。
 - [bl_arcade](https://github.com/appleboluo/bl_arcade) — 用像素游戏动画讲解科学原理。
-- [bl_grid](https://github.com/appleboluo/bl_grid) — 用历史行情回测 OKX 网格策略，仅供研究。
+- [bl_grid](https://github.com/appleboluo/bl_grid) — OKX 网格策略回测，仅供研究。
 
 <details>
 <summary>下载与使用说明</summary>
