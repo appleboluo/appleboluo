@@ -5,9 +5,7 @@
 
 ### 你好，我是菠萝同学 👋
 
-我做短视频，分享 AI 工具实测和自己写代码的过程。最近，我在开发 AI 创作平台 **BOLUO**。
-
-拍什么、怎么拍，评论区里常常就有答案。为了少翻几百条评论，我做了「云途」，把大家反复问的问题整理成下一条视频的选题。
+我做短视频，运营自媒体账号，平时用 AI 找选题、写脚本、剪片子。
 
 **[抖音](https://www.douyin.com/user/MS4wLjABAAAAA5YnD0VjvTxAWgqu_1vW_Sc0_iVpe79R-UVahnCVeKkujSuI0pNT2TGhUQkhOC_P)** · **[YouTube](https://www.youtube.com/@boluo同学)** · **[菠萝官网](https://boluoagi.com/)** · **[云途官网](https://www.yuntuagi.cn/)**
 
