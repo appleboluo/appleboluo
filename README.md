@@ -4,11 +4,10 @@
 
 **我的网站**　[菠萝科技](https://boluoagi.com/) · [云途](https://www.yuntuagi.cn/)
 
-📬 **联系我**
+📺 **我的频道**
 
 - 抖音　[菠萝同学](https://www.douyin.com/user/MS4wLjABAAAAA5YnD0VjvTxAWgqu_1vW_Sc0_iVpe79R-UVahnCVeKkujSuI0pNT2TGhUQkhOC_P)
 - YouTube　[@boluo同学](https://www.youtube.com/@boluo同学)
-- 邮箱　[miaomoo@126.com](mailto:miaomoo@126.com)
 
 <p align="center">
   <a href="https://boluoagi.com/"><picture>
@@ -20,7 +19,7 @@
 **我的项目**
 
 - [bl_topic](https://github.com/appleboluo/bl_topic) — 从热门评论中找选题、写脚本。
-- [bl_share](https://github.com/YuntuAGI/bl_share) — 手机和电脑互传视频、照片和文件。
+- [bl_share](https://github.com/YuntuAGI/bl_share) — 手机和电脑在局域网互传文件。
 - [bl_arcade](https://github.com/appleboluo/bl_arcade) — 用像素游戏动画讲解科学原理。
 - [bl_grid](https://github.com/appleboluo/bl_grid) — OKX 网格策略回测，仅供研究。
 
